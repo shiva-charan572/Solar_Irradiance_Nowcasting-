@@ -1,0 +1,5 @@
+Dataset Source: GOES / EUMETSAT-style cloud satellite imagery
+Frames collected: 5546
+Processed frames used: 2023
+Resolution after preprocessing: 128x128
+Region of Interest: Cropped satellite cloud channel
